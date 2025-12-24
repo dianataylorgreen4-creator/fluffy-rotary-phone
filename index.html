@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recruitment Opportunities</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #0b1f3a, #0f2f5c);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 14px;
+      padding: 38px;
+      max-width: 520px;
+      width: 92%;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .logo img {
+      height: 60px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 0.95rem;
+      opacity: 0.9;
+      margin-bottom: 28px;
+    }
+
+    details {
+      background: rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 0.95rem;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details p, details ul {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      opacity: 0.9;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    .progress {
+      margin-top: 28px;
+      height: 5px;
+      background: rgba(255,255,255,0.25);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: #3b82f6;
+      transition: width 1s linear;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 11px 24px;
+      border-radius: 999px;
+      background: #3b82f6;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="logo">
+    <img src="data:image/jpeg;base64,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" alt="Stravito">
+  </div>
+
+  <h1>Recruitment & Talent Opportunities</h1>
+  <div class="subtitle">
+    Explore roles across talent acquisition, recruitment, and executive search.
+  </div>
+
+  <!-- Talent Acquisition -->
+  <details>
+    <summary>Talent Acquisition (All Levels)</summary>
+    <p>
+      Drive end-to-end hiring strategies across diverse functions and regions,
+      partnering closely with business leaders to attract and retain top talent.
+    </p>
+    <ul>
+      <li>Workforce planning and talent strategy</li>
+      <li>Employer branding and candidate experience</li>
+      <li>Data-driven hiring decisions</li>
+      <li>Global and regional recruitment programs</li>
+    </ul>
+  </details>
+
+  <!-- Recruiter -->
+  <details>
+    <summary>Recruiter (Agency, In-House, Contract)</summary>
+    <p>
+      Manage full-cycle recruitment across technical, commercial,
+      and corporate roles, delivering high-quality candidates at speed.
+    </p>
+    <ul>
+      <li>Sourcing and pipeline development</li>
+      <li>Stakeholder and hiring manager partnership</li>
+      <li>Interview coordination and offer management</li>
+      <li>Market mapping and talent insights</li>
+    </ul>
+  </details>
+
+  <!-- Executive Search -->
+  <details>
+    <summary>Executive Search & Leadership Hiring</summary>
+    <p>
+      Lead confidential senior-level searches, advising clients and executives
+      on leadership assessment, succession planning, and organizational design.
+    </p>
+    <ul>
+      <li>C-suite and senior leadership searches</li>
+      <li>Board and advisory appointments</li>
+      <li>Leadership assessment and evaluation</li>
+      <li>Discreet, high-impact recruitment engagements</li>
+    </ul>
+  </details>
+
+  <div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="footer">
+    Redirecting to the recruitment portal in
+    <strong><span id="seconds">5</span></strong> seconds
+    <br>
+    <a class="btn" href="https://recruiterregeneration.com/">Continue now</a>
+  </div>
+</div>
+
+<script>
+  const redirectUrl = "https://recruiterregeneration.com/";
+  let seconds = 60;
+  const progressBar = document.getElementById("progressBar");
+  const secondsText = document.getElementById("seconds");
+
+  const timer = setInterval(() => {
+    seconds--;
+    secondsText.textContent = seconds;
+    progressBar.style.width = ((5 - seconds) / 5) * 100 + "%";
+
+    if (seconds <= 0) {
+      clearInterval(timer);
+      window.location.replace(redirectUrl);
+    }
+  }, 1000);
+</script>
+
+</body>
+</html>
